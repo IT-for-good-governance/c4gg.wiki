@@ -1,3 +1,3 @@
 - [1. Home](https://github.com/IT-for-good-governance/c4gg/wiki)
 - [2. Getting Started](https://github.com/IT-for-good-governance/c4gg/wiki/Getting-Started)
-- [3. Branching Model | Pull Request Guidelines](https://github.com/IT-for-good-governance/c4gg/wiki/Branching-Model---Pull-Request-Guidelines)
+- [3. Branching Model | Pull Request Guidelines](https://github.com/IT-for-good-governance/c4gg/wiki/Branching-Model-%7C-Pull-Request-Guidelines)
