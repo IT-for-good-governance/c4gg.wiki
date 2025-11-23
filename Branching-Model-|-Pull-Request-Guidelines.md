@@ -19,7 +19,7 @@ hotfix/* | Quick fixes to production issues
 - chore/[short-description]
 
 
-## 3 Pull Request Guidelines:
+## 3. Pull Request Guidelines:
 To keep our workflow clean, consistent, and easy to review, please follow these rules when creating a PR:
 
 ### 3.1 Pick Your Task → Create Your Branch
