@@ -1,1 +1,2 @@
 - [Home](https://github.com/IT-for-good-governance/c4gg/wiki)
+- [Getting Started](https://github.com/IT-for-good-governance/c4gg/wiki/Getting-Started)
