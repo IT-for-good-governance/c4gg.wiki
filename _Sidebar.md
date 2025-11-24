@@ -10,7 +10,7 @@
   - [Pull Request Guidelines](https://github.com/IT-for-good-governance/c4gg/wiki/Pull-Request-Guidelines)
   - [Review Process & Approval Rules](https://github.com/IT-for-good-governance/c4gg/wiki/Review-Process-&-Approval-Rules)
   - [Issue Creation Guidelines](https://github.com/IT-for-good-governance/c4gg/wiki/Issue-Creation-Guidelines)
-  - [New Feature Guidelines](https://github.com/IT-for-good-governance/c4gg/wiki/New-Feature
+  - [New Feature Guidelines](https://github.com/IT-for-good-governance/c4gg/wiki/New-Feature-Guidelines)
 
 **4. Project Reference**
   - [Project Structure](https://github.com/IT-for-good-governance/c4gg/wiki/Project-Structure)
