@@ -1,66 +1,30 @@
-To keep our workflow clean, consistent, and easy to review, please follow these rules when creating a PR:
+This document is designed to help contributors submit clear, effective, and high-quality pull requests. Following these guidelines ensures consistency, makes the review process smoother, and helps maintain the integrity and readability of our codebase. Whether you are fixing a bug, improving documentation, or introducing a new feature, these best practices will guide you through preparing, describing, and submitting your pull request. Thank you for helping us build a more collaborative and maintainable project!
 
-# 1. Pick Your Task → Create Your Branch
+# Before opening a PR
 
-**Before starting any work:**
-1. Pick your task from [Github Issues](https://github.com/orgs/IT-for-good-governance/projects/1)
-2. Create a branch using this naming pattern:
-```
-feature/<definition-from-task>
-```
-- Use the task definition or summary (shortened if needed)
-- Keep it readable and descriptive
+- Make sure tests pass locally.
+- Keep commits focused and use meaningful commit messages.
+- Run linters and formatters if project has them.
 
-**Example:**
-```txt
-feature/add-resident-verification
-feature/update-profile-endpoint
-feature/fix-email-validation
-```
+# Creating the PR
+- **Target branch:** `dev` (unless a production hotfix).
+- **PR title:** nearly identical to the Issue summary / GitHub task if present.
+- **Description must include:**
+  - Short summary of the change
+  - Related issue number (#123)
+  - Steps to test (manual steps + automated tests run, if needed)
+  - Migration or environment steps needed (if any)
+  - Screenshots for UI changes
+- **Link the Issue** in the PR body (e.g., “Fixes #123” is okay but we recommend not auto-closing — mention the link instead).
+- **Assign reviewer(s)** appropriate to the domain (frontend/backend).
+- **Add labels** if applicable (WIP, needs QA, docs).
 
-# 2. PR Title Must Match Task Summary
-Your Pull Request title should be almost the same as the task summary.
-This helps reviewers easily understand what the PR is about.<html>
+# After the PR is open
+- Address review comments promptly (24–48 hours preferred).
+- Push small, descriptive follow-up commits instead of force-pushing large rewrites.
+- Keep discussion focused on the change; move off-topic threads to Issues or Discord.
 
-Task Summary (GitHuhb Issue) | PR Title
--- | --
-"Add Certificate of Residency generation logic" | "Add Certificate of Residency generation logic"
-"Fix missing pagination in Residents module" | "Fix missing pagination in Residents module"
-
-> Note: Small adjustments are fine, but keep them aligned.
-
-# 3. Target the Correct Branch
-- PRs should always target: `dev`
-- Unless it's a production hotfix: `main` -> via hotfix/branch
-
-
-# 3. Fill Out the PR Template Properly
-**Your PR should include:**
-- Summary of changes
-- Screenshots (if UI-related)
-- Any migrations or breaking changes
-- **IMPORTANT:** Related Github Issues task ID
-
-This helps other developers review your work efficiently.
-
-# 4. Stale PR Auto-Reject (2 Weeks)
-To keep the repository clean:
-
-- Any PR with no activity for 14 days will be automatically rejected/closed.
-- This includes PRs waiting for updates, changes, or responses.
-- You can always reopen or create a new PR if you continue working on the branch.
-
-This prevents long-forgotten PRs from piling up.
-
-# 5. Request Review Properly
-- Assign at least one reviewer (frontend/backend depending on the task)
-- Do not merge your own PR
-- Wait for approval before merging
-
-# 6. Keep PRs Small
-Small PRs = faster review, fewer conflicts.
-
-**A good PR is:**
-- Focused on one task only
-- Easy to read
-- Under 300–400 lines of effective changes if possible
+# Stale PRs and Branch Housekeeping
+- PRs with no activity for 14 days will be automatically closed (stale auto-reject).
+- Branches not updated for long periods should be cleaned up by maintainers.
+- If work resumes, reopen the PR or open a fresh PR from an updated branch.
