@@ -4,25 +4,26 @@ C4GG is built on openness, collaboration, and continuous inquiry. Our workflow i
 
 All tasks start and end in [GitHub Issues](https://github.com/orgs/IT-for-good-governance/projects/1).
 
-## How tasks flow:
+## How tasks flow (high-level)
 
-1. Task is created — via product requirements, bugs, or feature requests
-2. Anyone can self-assign a task they want to work on
-3. Developer creates a feature branch based on the task
-4. Development begins
-5. Developer submits a PR linked to the Issue
-6. Review
-7. Merge into develop
-8. Developer manually closes the issue after merge
+1. **Idea / Request** — someone proposes a change (feature, fix, bug, doc)
+2. **Issue is created** (see Issue Creation Guidelines)
+3. **Anyone may self-assign** the Issue they will work on
+4. **Create a feature/fix/bug** branch from develop using the naming pattern (e.g. `feature/...`, `fix/...`, `bugfix/...`)
+5.** Develop locally** and push the branch
+6. **Open a Pull Request** linking the Issue (see Pull Request Process)
+7. **Review & QA testing** happen according to the Review Process
+8. **PR** is merged into `dev` branch
+9. **Developer closes the Issue manually** after confirming everything is finished
 
 
-## Types of tasks (GitHub Labels):
+## Task Types (GitHub Labels)
 
-- **Feature:** New module or function
-- **Bug:** Incorrect behavior needing a fix
-- **Chore:** Cleanups, upgrades, DevOps
-- **Refactor:** Improve code structure
-- **Documentation:** Wiki, comments, diagrams
-- **Design:** UI/UX tasks
-
-Discussion – questions or proposals
+* **Feature **– new functionality (see full description below)
+* **Fix **– small corrective changes that are not urgent hotfixes (minor logic or UI corrections)
+* **Bug **– incorrect or broken behavior that prevents expected function
+* **Chore **– maintenance, dependency upgrades, environment fixes
+* **Refactor** – restructure code without changing external behavior
+* **Documentation **– docs, wiki, README updates
+* **Design **– UI/UX work, Figma updates
+* **Discussion** – proposals, RFCs, or design questions
