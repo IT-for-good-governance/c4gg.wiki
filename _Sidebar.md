@@ -3,3 +3,4 @@
 - [3. Branching Model](https://github.com/IT-for-good-governance/c4gg/wiki/Branching-Model)
 - [4. How We Work](https://github.com/IT-for-good-governance/c4gg/wiki/How-We-Work)
 - [5. Pull Request Guidelines](https://github.com/IT-for-good-governance/c4gg/wiki/Pull-Request-Guidelines)
+- [6. Review Process & Approval Rules](https://github.com/IT-for-good-governance/c4gg/wiki/Review-Process-&-Approval-Rules)
