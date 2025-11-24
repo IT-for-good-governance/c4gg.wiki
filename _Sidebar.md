@@ -5,4 +5,4 @@
 - [5. Pull Request Guidelines](https://github.com/IT-for-good-governance/c4gg/wiki/Pull-Request-Guidelines)
 - [6. Review Process & Approval Rules](https://github.com/IT-for-good-governance/c4gg/wiki/Review-Process-&-Approval-Rules)
 - [7. Issue Creation Guidelines](https://github.com/IT-for-good-governance/c4gg/wiki/Issue-Creation-Guidelines)
-- [8. New Feature](https://github.com/IT-for-good-governance/c4gg/wiki/New-Feature)
+- [8. New Feature Guidelines](https://github.com/IT-for-good-governance/c4gg/wiki/New-Feature)
